@@ -1948,7 +1948,7 @@
   .speaker-grid.speaker-grid-home {
     margin-top: 0;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 22px 20px;
     justify-items: center;
   }
@@ -2120,10 +2120,10 @@
   }
   .mitra-partner-logos {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     align-items: stretch;
-    max-width: 420px;
+    max-width: 640px;
     margin-inline: auto;
   }
   .mitra-logo-sm {
@@ -2135,7 +2135,8 @@
     width: auto;
     max-width: 100%;
   }
-  .mitra-logo-sm img.mitra-logo-bri {
+  .mitra-logo-sm img.mitra-logo-bri,
+  .mitra-logo-sm img.mitra-logo-antam {
     height: 36px !important;
     max-width: 140px;
   }
@@ -2636,7 +2637,7 @@
   @media (max-width: 1100px) {
     .speaker-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
     .speaker-grid.speaker-grid-home {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
     }
     .sponsor-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .gallery-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
